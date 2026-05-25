@@ -1,0 +1,8 @@
+deepface
+opencv-python
+numpy
+scikit-learn
+anthropic
+Pillow
+tqdm
+tf-keras
